@@ -1,0 +1,5 @@
+{
+  "name": "Transcriptor de Audio",
+  "description": "Una herramienta de productividad para transcribir automáticamente archivos de audio al español, permitiendo a los usuarios editar y exportar las transcripciones.",
+  "requestFramePermissions": []
+}
